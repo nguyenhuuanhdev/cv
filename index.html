@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Nguyen Huu Anh - Resume</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    background: #fff;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: 'Arial', 'Helvetica Neue', sans-serif;
+    color: #1a1a1a;
+    line-height: 1.5;
+    padding: 0;
+  }
+  .page {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 0;
+    /* box-shadow: 0 2px 10px rgba(0,0,0,0.15); */
+  }
+  header { text-align: center; margin-bottom: 20px; }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 8px 0;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+  }
+  .contact-info {
+    font-size: 13px;
+    color: #333;
+  }
+  .contact-info a { color: #333; text-decoration: none; }
+  .contact-info a:hover { text-decoration: underline; }
+  .contact-info .sep { margin: 0 8px; color: #333; }
+
+  section { margin-top: 22px; }
+
+  h2.section-title {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border-bottom: 1.5px solid #1a1a1a;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+  }
+
+  .summary-text {
+    font-size: 13px;
+    text-align: justify;
+  }
+
+  .skills-category {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-bottom: 4px;
+  }
+  .skills-category:first-child { margin-top: 0; }
+
+  ul {
+    margin: 0 0 0 18px;
+    padding: 0;
+    font-size: 13px;
+  }
+  ul li { margin-bottom: 2px; }
+
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 13px;
+  }
+  .entry-title {
+    font-weight: bold;
+    font-size: 14px;
+  }
+  .entry-date {
+    font-weight: normal;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .entry-subtitle {
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 2px;
+  }
+  .entry-techstack {
+    font-style: italic;
+    font-size: 12.5px;
+    color: #333;
+    margin-bottom: 6px;
+  }
+
+  .job-block, .project-block {
+    margin-bottom: 18px;
+  }
+  .job-block:last-child, .project-block:last-child {
+    margin-bottom: 0;
+  }
+
+  .edu-degree {
+    font-weight: bold;
+    font-size: 13px;
+  }
+  .edu-detail {
+    font-size: 13px;
+  }
+
+  .languages-text {
+    font-size: 13px;
+  }
+
+  a.link { color: #1a1a1a; }
+
+  
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1>Nguyen Huu Anh</h1>
+  <div class="contact-info">
+    <a href="mailto:nguyenhuuanhdev@gmail.com">nguyenhuuanhdev@gmail.com</a>
+    <span class="sep">&bull;</span>
+
+    <a href="tel:+84965987832">0965987832</a>
+    <span class="sep">&bull;</span>
+
+    <span>GitHub:
+      <a href="https://github.com/nguyenhuuanhdev" target="_blank" rel="noopener">
+        nguyenhuuanhdev
+      </a>
+    </span>
+    <span class="sep">&bull;</span>
+
+    <span>LinkedIn:
+      <a href="https://www.linkedin.com/in/nguyenhuuanhdev" target="_blank" rel="noopener">
+        nguyenhuuanhdev
+      </a>
+    </span>
+    <span class="sep">&bull;</span>
+
+    <span>Hanoi, Vietnam</span>
+  </div>
+</header>
+
+  <section>
+    <h2 class="section-title">Summary</h2>
+    <p class="summary-text">
+      Backend-oriented Software Engineering student at Hanoi University of Business and Technology (HUBT) with strong interest
+      in backend development using Golang. Experienced in building CRUD-based systems, RESTful APIs, and full-featured web
+      applications through academic and personal projects. Familiar with Docker, GitHub, and database operations, with strong
+      self-learning and problem-solving skills.
+    </p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-category">Languages & Back-end:</div>
+    <ul><li>Golang</li></ul>
+
+    <div class="skills-category">Front-end</div>
+    <ul><li>HTML, CSS, JavaScript</li></ul>
+
+    <div class="skills-category">Databases & Storage</div>
+    <ul><li>Microsoft SQL Server, PostgreSQL, Redis, MinIO</li></ul>
+
+    <div class="skills-category">Other</div>
+    <ul>
+      <li>Deployment: Vercel, Render</li>
+      <li>Backend Tools: Docker</li>
+      <li>Version Control: Git, GitHub</li>
+      <li>Tools: Postman</li>
+    </ul>
+  </section>
+
+  <section>
+      <h2 class="section-title">Work Experience</h2>
+
+      <div class="job-block">
+        <div class="entry-header">
+          <span class="entry-title">Backend Developer Intern</span>
+          <span class="entry-date">Jun 2025 – Aug 2025 | Hanoi</span>
+        </div>
+    <div class="entry-subtitle">CV Group</div>
+    <div class="entry-techstack">Tech stack: Golang, PostgreSQL, Docker, Git</div>
+
+          <ul>
+            <li>Gained practical exposure to backend development using Golang in a team environment.</li>
+            <li>Learned the structure and development workflow of a Go-based web application.</li>
+            <li>Practiced working with RESTful APIs, PostgreSQL, Git, and Docker under team guidance.</li>
+            <li>Assisted with basic API testing and database-related tasks during development.</li>
+            <li>Gained familiarity with <b>CVMap.vn</b>, a recruitment and job management platform, through the development environment.</li>
+            <li>Website: <a class="link" href="https://cvmap.vn" style="text-decoration: none;">https://cvmap.vn</a></li>
+          </ul>
+      </div>
+  </section>
+
+
+  <section>
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-block">
+      <!-- <div class="entry-header">
+        <span class="entry-title">CVMap.vn  Job Platform</span>
+        <span class="entry-date">2025 Present</span>
+      </div>
+      <div class="entry-techstack">Tech stack: Golang, PostgreSQL, Docker, GitHub</div>
+      <ul>
+        <li>Developed a recruitment and job management platform for managing job posts and company information.</li>
+        <li>Built CRUD-based backend systems and RESTful APIs using Golang.</li>
+        <li>Worked mainly with endpoint handling, transport layer, and database operations.</li>
+        <li>Designed and implemented APIs for job posts, company management, and candidate-related features.</li>
+        <li>Managed database schema and migrations using migration tools.</li>
+        <li>Supported minor frontend adjustments using HTML and CSS.</li>
+        <li>Used Docker for development environment setup and deployment.</li>
+        <li>Managed source code and collaboration workflows using GitHub.</li>
+        <li>Website: <a class="link" href="https://cvmap.vn">https://cvmap.vn</a></li>
+        <li>Play Store: CVMap - B&#7843;n &#273;&#7891; vi&#7879;c l&#224;m</li>
+        <li>App Store: CVMap - B&#7843;n &#273;&#7891; vi&#7879;c l&#224;m</li>
+      </ul>
+    </div> -->
+    <div class="project-block">
+      <div class="entry-header">
+        <span class="entry-title">Telegram Automated Scheduler | Personal Project</span>
+        <span class="entry-date">Apr 2026 – May 2026</span>
+      </div>
+      <div class="entry-techstack">Tech stack: Golang, PostgreSQL, sqlc, Telegram API, Docker, Linux Server, HTML/CSS/JS</div>
+      <ul>
+        <li>Developed a full-stack automated message scheduling system integrated with Telegram Bot API and PostgreSQL.</li>
+        <li>Built a RESTful API using Go native <code>net/http</code> to handle schedule operations (CRUD) with CORS middleware support.</li>
+        <li>Implemented a background scheduler using Go routines and tickers to periodically fetch and dispatch pending messages every 10 seconds.</li>
+        <li>Utilized <code>sqlc</code> for type-safe SQL query generation, ensuring high-performance and error-free database interactions.</li>
+        <li>Designed and managed relational database schemas in PostgreSQL to track schedule statuses (pending, sent, failed).</li>
+        <li>Containerized the Go backend with Docker and deployed the application to a Linux server via SSH using Docker Hub CI/CD-style workflow.</li>
+        <li>Built an interactive, responsive Web UI to manage schedules directly through the browser.</li>
+      </ul>
+    </div>
+
+    <div class="project-block">
+      <div class="entry-header">
+        <span class="entry-title">E-commerce Website | Personal Project</span>
+        <span class="entry-date">Apr 2026 – Jun 2026</span>
+      </div>
+      <div class="entry-techstack">Tech stack: Golang, PostgreSQL, HTML, CSS, JavaScript, Docker, GitHub</div>
+      <ul>
+        <li>Developed a full-featured e-commerce website with backend APIs and database management.</li>
+        <li>Built CRUD APIs for product management and order processing.</li>
+        <li>Implemented features such as shopping cart, checkout flow, and authentication.</li>
+        <li>Worked mainly with endpoint handling, transport layer, and database operations.</li>
+        <li>Designed and managed PostgreSQL database schema using migration tools.</li>
+        <li>Built responsive frontend interfaces using HTML, CSS, and JavaScript.</li>
+        <li>Used Docker and GitHub for development and version control workflows.</li>
+      </ul>
+    </div>
+
+    <div class="project-block">
+      <div class="entry-header">
+        <span class="entry-title">Social Content Platform — Microservices Backend + React Frontend | Personal Project</span>
+        <span class="entry-date">Aug 2026 – Present</span>
+      </div>
+      <div class="entry-techstack">Tech stack: Golang, Gin, React (Vite), PostgreSQL, pgx, Redis, MinIO, JWT, OAuth 2.0 (Google), Docker</div>
+      <ul>
+        <li>Built a 3-service Go backend (auth, content, profile), each running on its own port with an independent PostgreSQL database.</li>
+        <li>Implemented auth-service with email/password registration, Google OAuth sign-up/sign-in, and JWT access/refresh token issuance.</li>
+        <li>Built content-service to verify JWTs and manage posts, comments, votes, likes, and shares through a RESTful API.</li>
+        <li>Built profile-service to store user identity data (avatar, display name, bio) separately from content-service, keeping post ownership as just a user ID reference.</li>
+        <li>Developed a React (Vite) frontend integrating directly with all 3 backend services via separate environment-configured base URLs, handling registration, login (including Google sign-in), and token-authenticated requests.</li>
+        <li>Containerized each backend service independently with Docker, each with its own port and database.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Education</h2>
+    <div class="entry-header">
+      <span class="edu-degree">Hanoi University of Business and Technology (HUBT)</span>
+      <span class="entry-date">Aug 2024 – Present</span>
+    </div>
+    <div class="edu-detail">Information Technology</div>
+    <div class="edu-detail">3rd-year Student | GPA: 3.5</div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Languages</h2>
+    <div class="languages-text">English: Basic</div>
+  </section>
+
+</div>
+</body>
+</html>
