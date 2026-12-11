@@ -36,7 +36,7 @@
   }
   .contact-info a { color: #333; text-decoration: none; }
   .contact-info a:hover { text-decoration: underline; }
-  .contact-info .sep { margin: 0 8px; color: #333; }
+  .contact-info .sep { margin: 0 5px; color: #333; }
 
   section { margin-top: 22px; }
 
@@ -55,14 +55,11 @@
     text-align: justify;
   }
 
-  .skills-category {
-    font-style: italic;
-    font-weight: bold;
-    font-size: 13px;
-    margin-top: 10px;
-    margin-bottom: 4px;
-  }
-  .skills-category:first-child { margin-top: 0; }
+  .skill-line { font-size: 13px; margin-bottom: 3px; }
+  .skills-category { font-weight: bold; }
+
+  .contact-info .ci { display: inline-flex; align-items: center; gap: 4px; }
+  .contact-info .icon { width: 13px; height: 13px; fill: #333; flex-shrink: 0; }
 
   ul {
     margin: 0 0 0 18px;
@@ -119,7 +116,12 @@
 
   a.link { color: #1a1a1a; }
 
-  
+  @page { size: A4; margin: 12mm 14mm; }
+  @media print {
+    .contact-info { white-space: nowrap; font-size: 12.5px; }
+    ul li { break-inside: avoid; }
+    .entry-header, .entry-subtitle, .entry-techstack, h2.section-title { break-after: avoid; }
+  }
 </style>
 </head>
 <body>
@@ -128,59 +130,35 @@
   <header>
   <h1>Nguyen Huu Anh</h1>
   <div class="contact-info">
-    <a href="mailto:nguyenhuuanhdev@gmail.com">nguyenhuuanhdev@gmail.com</a>
+    <span class="ci"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3l-8 4.9zM19.4 7H4.6L12 11.5 19.4 7z"/></svg><a href="mailto:nguyenhuuanhdev@gmail.com">nguyenhuuanhdev@gmail.com</a></span>
     <span class="sep">&bull;</span>
-
-    <a href="tel:+84965987832">0965987832</a>
+    <span class="ci"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg><a href="tel:+84965987832">0965987832</a></span>
     <span class="sep">&bull;</span>
-
-    <span>GitHub:
-      <a href="https://github.com/nguyenhuuanhdev" target="_blank" rel="noopener">
-        nguyenhuuanhdev
-      </a>
-    </span>
+    <span class="ci"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><a href="https://github.com/nguyenhuuanhdev" target="_blank" rel="noopener">nguyenhuuanhdev</a></span>
     <span class="sep">&bull;</span>
-
-    <span>LinkedIn:
-      <a href="https://www.linkedin.com/in/nguyenhuuanhdev" target="_blank" rel="noopener">
-        nguyenhuuanhdev
-      </a>
-    </span>
+    <span class="ci"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><a href="https://www.linkedin.com/in/nguyenhuuanhdev" target="_blank" rel="noopener">nguyenhuuanhdev</a></span>
     <span class="sep">&bull;</span>
-
-    <span>Hanoi, Vietnam</span>
+    <span class="ci"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span>Hanoi, Vietnam</span></span>
   </div>
 </header>
 
   <section>
     <h2 class="section-title">Summary</h2>
     <p class="summary-text">
-      Backend-oriented Software Engineering student at Hanoi University of Business and Technology (HUBT) with strong interest
-      in backend development using Golang. Experienced in building CRUD-based systems, RESTful APIs, and full-featured web
-      applications through academic and personal projects. Familiar with Docker, GitHub, and database operations, with strong
-      self-learning and problem-solving skills.
+      Software Engineering student at Hanoi University of Business and Technology (HUBT) with hands-on experience across the
+      full stack, from Golang and Node.js backends, RESTful APIs and databases to responsive web interfaces and real-time
+      multiplayer applications. Passionate about building products, enthusiastic and hardworking, with a strong
+      eagerness to learn new technologies and grow as a full-stack developer.
     </p>
   </section>
 
   <section>
     <h2 class="section-title">Technical Skills</h2>
 
-    <div class="skills-category">Languages & Back-end:</div>
-    <ul><li>Golang</li></ul>
-
-    <div class="skills-category">Front-end</div>
-    <ul><li>HTML, CSS, JavaScript</li></ul>
-
-    <div class="skills-category">Databases & Storage</div>
-    <ul><li>Microsoft SQL Server, PostgreSQL, Redis, MinIO</li></ul>
-
-    <div class="skills-category">Other</div>
-    <ul>
-      <li>Deployment: Vercel, Render</li>
-      <li>Backend Tools: Docker</li>
-      <li>Version Control: Git, GitHub</li>
-      <li>Tools: Postman</li>
-    </ul>
+    <div class="skill-line"><span class="skills-category">Back-end:</span> Golang</div>
+    <div class="skill-line"><span class="skills-category">Front-end:</span> HTML, CSS, JavaScript</div>
+    <div class="skill-line"><span class="skills-category">Databases:</span> Microsoft SQL Server, PostgreSQL, Redis, MinIO</div>
+    <div class="skill-line"><span class="skills-category">Other:</span> Vercel, Render, Docker, Git, GitHub, Postman</div>
   </section>
 
   <section>
@@ -189,7 +167,7 @@
       <div class="job-block">
         <div class="entry-header">
           <span class="entry-title">Backend Developer Intern</span>
-          <span class="entry-date">Jun 2025 – Aug 2025 | Hanoi</span>
+          <span class="entry-date">06/2025 – 08/2025 | Hanoi</span>
         </div>
     <div class="entry-subtitle">CV Group</div>
     <div class="entry-techstack">Tech stack: Golang, PostgreSQL, Docker, Git</div>
@@ -232,41 +210,41 @@
     <div class="project-block">
       <div class="entry-header">
         <span class="entry-title">Telegram Automated Scheduler | Personal Project</span>
-        <span class="entry-date">Apr 2026 – May 2026</span>
+        <span class="entry-date">09/2026 – 10/2026</span>
       </div>
-      <div class="entry-techstack">Tech stack: Golang, PostgreSQL, sqlc, Telegram API, Docker, Linux Server, HTML/CSS/JS</div>
+      <div class="entry-techstack">Tech stack: Golang, PostgreSQL (Neon), sqlc, pgx, Telegram Bot API, HTML/CSS/JS, Render</div>
       <ul>
-        <li>Developed a full-stack automated message scheduling system integrated with Telegram Bot API and PostgreSQL.</li>
-        <li>Built a RESTful API using Go native <code>net/http</code> to handle schedule operations (CRUD) with CORS middleware support.</li>
-        <li>Implemented a background scheduler using Go routines and tickers to periodically fetch and dispatch pending messages every 10 seconds.</li>
-        <li>Utilized <code>sqlc</code> for type-safe SQL query generation, ensuring high-performance and error-free database interactions.</li>
-        <li>Designed and managed relational database schemas in PostgreSQL to track schedule statuses (pending, sent, failed).</li>
-        <li>Containerized the Go backend with Docker and deployed the application to a Linux server via SSH using Docker Hub CI/CD-style workflow.</li>
-        <li>Built an interactive, responsive Web UI to manage schedules directly through the browser.</li>
+        <li>Built a full-stack message scheduling app in Go: users compose messages in a web UI, pick a send time, and a Telegram bot delivers them to a group on schedule.</li>
+        <li>Designed a REST API with Go's standard <code>net/http</code> (method-based routing) to create, list, cancel, retry and delete schedules, with server-side input validation.</li>
+        <li>Implemented an event-driven background worker using goroutines and channels that sleeps until the next due message and wakes instantly on new schedules, instead of polling the database at a fixed interval.</li>
+        <li>Prevented duplicate sends by atomically claiming due jobs with <code>UPDATE … FOR UPDATE SKIP LOCKED</code>, tracking each message through a <code>pending → sending → sent / failed / canceled</code> lifecycle.</li>
+        <li>Used <code>sqlc</code> with a <code>pgx</code> connection pool for type-safe, generated SQL queries on PostgreSQL (Neon).</li>
+        <li>Integrated the Telegram Bot API to display live group info (name, member count) with in-memory caching, and automatically switched to the new chat ID when the group was upgraded to a supergroup.</li>
+        <li>Built a responsive web UI (vanilla HTML/CSS/JS, dark mode) served from a single Go binary via <code>go:embed</code>, deployed on Render with health checks and graceful shutdown.</li>
+        <li>Demo: <a class="link" href="https://schedulerdev.onrender.com" target="_blank" rel="noopener" style="text-decoration: none;">schedulerdev.onrender.com</a></li>
       </ul>
     </div>
 
     <div class="project-block">
       <div class="entry-header">
-        <span class="entry-title">E-commerce Website | Personal Project</span>
-        <span class="entry-date">Apr 2026 – Jun 2026</span>
+        <span class="entry-title">BAMBOO BIRD: Browser-based Multiplayer Game | Personal Project</span>
+        <span class="entry-date">04/2026 – 06/2026</span>
       </div>
-      <div class="entry-techstack">Tech stack: Golang, PostgreSQL, HTML, CSS, JavaScript, Docker, GitHub</div>
+      <div class="entry-techstack">Tech stack: Unity (C#), Node.js, WebSocket, WebGL</div>
       <ul>
-        <li>Developed a full-featured e-commerce website with backend APIs and database management.</li>
-        <li>Built CRUD APIs for product management and order processing.</li>
-        <li>Implemented features such as shopping cart, checkout flow, and authentication.</li>
-        <li>Worked mainly with endpoint handling, transport layer, and database operations.</li>
-        <li>Designed and managed PostgreSQL database schema using migration tools.</li>
-        <li>Built responsive frontend interfaces using HTML, CSS, and JavaScript.</li>
-        <li>Used Docker and GitHub for development and version control workflows.</li>
+        <li>Built a real-time multiplayer server (Node.js + WebSocket) with code-based rooms for 2–8 players, covering lobby, ready check, match start and leaderboard.</li>
+        <li>Designed a JSON client–server protocol with seed-based map sync to keep network traffic minimal, plus a spectator mode that follows the leader.</li>
+        <li>Designed the progression system (100+ character shop, 100 daily quests, 4-tier character upgrades), with save-data migration that keeps players&#39; progress.</li>
+        <li>Designed and built 9 UI screens with input forms, responsive on mobile, with English/Vietnamese localization.</li>
+        <li>Generated all graphics and audio in code for a lightweight build, and deployed client and server to the cloud with a single config file (IaC).</li>
+        <li>Demo: <a class="link" href="https://bamboobird.onrender.com/" target="_blank" rel="noopener" style="text-decoration: none;">bamboobird.onrender.com</a></li>
       </ul>
     </div>
 
-    <div class="project-block">
+    <!-- <div class="project-block">
       <div class="entry-header">
         <span class="entry-title">Social Content Platform — Microservices Backend + React Frontend | Personal Project</span>
-        <span class="entry-date">Aug 2026 – Present</span>
+        <span class="entry-date">08/2026 – Present</span>
       </div>
       <div class="entry-techstack">Tech stack: Golang, Gin, React (Vite), PostgreSQL, pgx, Redis, MinIO, JWT, OAuth 2.0 (Google), Docker</div>
       <ul>
@@ -277,14 +255,14 @@
         <li>Developed a React (Vite) frontend integrating directly with all 3 backend services via separate environment-configured base URLs, handling registration, login (including Google sign-in), and token-authenticated requests.</li>
         <li>Containerized each backend service independently with Docker, each with its own port and database.</li>
       </ul>
-    </div>
+    </div> -->
   </section>
 
   <section>
     <h2 class="section-title">Education</h2>
     <div class="entry-header">
       <span class="edu-degree">Hanoi University of Business and Technology (HUBT)</span>
-      <span class="entry-date">Aug 2024 – Present</span>
+      <span class="entry-date">08/2024 – Present</span>
     </div>
     <div class="edu-detail">Information Technology</div>
     <div class="edu-detail">3rd-year Student | GPA: 3.5</div>
